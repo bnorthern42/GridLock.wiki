@@ -1,33 +1,23 @@
-# GridLock Documentation Wiki
+# GridLock Documentation Wiki (`v0.8.66`)
 
-Welcome to the **GridLock** documentation wiki, automatically synchronized from the `docs/` tree on `master`.
+Welcome to the **GridLock** documentation wiki, synchronized automatically from `docs/` on `master`.
 
 ![GridLock Workspace Overview](screenshots/workspace_overview.png)
 
-## User Documentation
+## Getting Started & Workflows
 
-- [User Guide](User-Guide) - End-to-end walkthrough for MPI debugging, source editing, conditional breakpoints, and SLURM import
-- [Hands-On Tutorial](Tutorial) - Step-by-step exercises using the bundled MPI showcase targets
-- [Themes and Fonts](Themes) - Previews and color palettes for all built-in dark and light themes
-- [User Manual](User-Manual) - Interface, HPC workflows, and advanced debugging reference
-  - [Interface Guide](User-Interface-Guide)
-  - [HPC Workflows](User-HPC-Workflows)
-  - [Advanced Debugging](User-Advanced-Debugging)
+- [Installation and Building](Installation-and-Building): Linux dependencies (Arch, Ubuntu/Debian, Fedora), AppImage usage on Wayland and X11, Meson/Ninja build, tutorial compilation, and CLI options.
+- [Quickstart and Workflows](Quickstart-and-Workflows): Launching local MPI jobs, attaching to live `/proc` OpenMPI/MPICH/SLURM jobs (`Ctrl+Alt+P`), debugging `qemu-user -g` and `gdbserver` targets (`target remote`), and importing `#SBATCH` scripts.
+- [Tutorials Walkthrough](Tutorials-Walkthrough): Step-by-step exercises for all 7 primary C++ MPI showcase programs and 5 auxiliary demos in `tutorial/`.
 
-## Architecture & Roadmap
+## User Reference
 
-- [Architecture Overview](Architecture) - Window layout, dock structure, and coordinator signal wiring
-- [Engineering Roadmap](Roadmap) - Planned milestones from v0.8.7 through v1.0.0
+- [User Manual: UI and Debugging](User-Manual-UI-and-Debugging): Perspectives (`Alt+1..3`), menus, toolbars, docks, `clangd` LSP, conditional breakpoints, logpoints, hardware watchpoints, and keyboard shortcuts.
+- [MPI Diagnostics and HPC Analysis](MPI-Diagnostics-and-HPC-Analysis): MPMD FIFO coordinator mechanics, `ServerRackView`, `DeadlockAnalyzer`, `MpiNetworkLogWidget`, `DifferentialGrid` outlier highlighting, and `Package Manager` (`spack`, `dnf`, `pacman`, `apt`).
+- [Memory, Reverse Engineering, and Profiling](Memory-Reverse-Engineering-and-Profiling): `MemView` (`process_vm_readv`, `Diff Ranks`, `Export`), `MemoryProfilerWidget` (`smaps` + `LD_PRELOAD` heap callers), `PointerGraphDialog`, `DisassemblyView` (2D CFG + Decompiler + Xrefs + Patching), and `RegisterView`.
+- [Configuration and Customization](Configuration-and-Customization): `PreferencesDialog`, 12 built-in dark and light theme palettes, `config.toml` and `.gridlock/` session files, and build auto-detection.
 
-## Developer Documentation
+## Architecture, Testing & Roadmap
 
-- [Developer Guide](Developer-Guide) - Internal subsystem index
-- [Environment Setup and Build](Developer-Environment-Setup)
-- [Backend Architecture Core](Developer-Architecture-Core)
-  - [HPC and Native Memory Engine](Developer-Core-HPC-and-Memory)
-  - [Managers and Models](Developer-Core-Managers-and-Models)
-- [UI Internals and Views](Developer-UI-Internals)
-  - [Views and Docks](Developer-UI-Views-and-Docks)
-  - [Widgets and Dialogs](Developer-UI-Widgets-and-Dialogs)
-- [Testing and CI Pipeline](Developer-Testing-and-CI)
-  - [Test Harness](Developer-Testing-Harness)
+- [Developer Architecture and Testing](Developer-Architecture-and-Testing): Repository structure, `GdbRankCoordinator` / `DapCoordinator` / `ProcessScanner` internals, all 22 Meson test suites, coverage, and screenshot generation.
+- [Engineering Roadmap](Roadmap): Planned milestones from `v0.8.7` through `v1.0.0`.

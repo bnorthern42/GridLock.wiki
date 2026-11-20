@@ -2,27 +2,17 @@
 
 - [Home](Home)
 
-**User Guides**
-- [User Guide](User-Guide)
-- [Tutorial](Tutorial)
-- [Themes & Fonts](Themes)
-- [User Manual](User-Manual)
-  - [Interface Guide](User-Interface-Guide)
-  - [HPC Workflows](User-HPC-Workflows)
-  - [Advanced Debugging](User-Advanced-Debugging)
+**Getting Started**
+- [Installation & Building](Installation-and-Building)
+- [Quickstart & Workflows](Quickstart-and-Workflows)
+- [Tutorials Walkthrough](Tutorials-Walkthrough)
 
-**Architecture & Plan**
-- [Architecture](Architecture)
-- [Roadmap](Roadmap)
+**User Reference**
+- [UI & Debugging Manual](User-Manual-UI-and-Debugging)
+- [MPI Diagnostics & HPC](MPI-Diagnostics-and-HPC-Analysis)
+- [Memory, RE & Profiling](Memory-Reverse-Engineering-and-Profiling)
+- [Configuration & Themes](Configuration-and-Customization)
 
-**Developer Docs**
-- [Developer Guide](Developer-Guide)
-- [Environment Setup](Developer-Environment-Setup)
-- [Architecture Core](Developer-Architecture-Core)
-  - [HPC & Memory](Developer-Core-HPC-and-Memory)
-  - [Managers & Models](Developer-Core-Managers-and-Models)
-- [UI Internals](Developer-UI-Internals)
-  - [Views & Docks](Developer-UI-Views-and-Docks)
-  - [Widgets & Dialogs](Developer-UI-Widgets-and-Dialogs)
-- [Testing & CI](Developer-Testing-and-CI)
-  - [Test Harness](Developer-Testing-Harness)
+**Internals & Plan**
+- [Developer Architecture](Developer-Architecture-and-Testing)
+- [Engineering Roadmap](Roadmap)
