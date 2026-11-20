@@ -8,6 +8,7 @@
 - [Tutorials Walkthrough](Tutorials-Walkthrough)
 
 **User Reference**
+- [Keyboard Shortcuts](Keyboard-Shortcuts-and-Reference)
 - [UI & Debugging Manual](User-Manual-UI-and-Debugging)
 - [MPI Diagnostics & HPC](MPI-Diagnostics-and-HPC-Analysis)
 - [Memory, RE & Profiling](Memory-Reverse-Engineering-and-Profiling)
