@@ -102,14 +102,14 @@ To keep every translation unit under 500 lines while maintaining fast incrementa
 
 ### Native C99 Plugin ABI (`include/gridlock/plugin_api.h`)
 
-GridLock exposes a frozen C99 binary interface (`GRIDLOCK_PLUGIN_ABI_MAJOR = 1`, `GRIDLOCK_PLUGIN_ABI_MINOR = 0`) paired with an optional header-only C++23 wrapper ([`include/gridlock/plugin_cpp_helpers.hpp`](../include/gridlock/plugin_cpp_helpers.hpp)) so external domain extensions inspect stopped MPI ranks and extend workstation UI surfaces without linking Qt6 or internal debugger libraries. Documentation is organized into four guides plus the scaffolding generator:
-* [Plugins (User Guide)](Plugins.md): Multi-forge installation (GitHub, GitLab subgroups, Codeberg, Gitea, custom Git URLs), `plugins.toml` + `plugins-lock.toml` sync, `Version (<commit_short>)` provenance, `Update` / `Update All`, live **Hot-Reload Now**, workspace `SHA-256` trust approval, and `gridlock --verify-plugin <path>`.
-* [Plugin Architecture, Lifecycle, Security & Build Pipeline](Plugin-Architecture-and-Lifecycle.md): Architecture diagrams, pre-`dlopen` trust gating, `PluginVerifier`, `hotReloadPlugins` (`STB_GNU_UNIQUE` symbol check + session replay), silent MI channels (`m_pendingPluginEvals` / `m_pendingPluginMemReads`), enforced resource quotas, and `PluginInstaller` internals.
-* [C99 Plugin ABI & C++23 Wrapper Specification](Plugin-C99-ABI-Reference.md): Exact 64-bit struct byte offsets for all 9 ABI structs (`GridLockHostApi` `312 B`, `GridLockPluginDescriptor` `160 B`, `GridLockStopInfo` `64 B`, `GridLockVariableContext` `80 B`, `GridLockSurfaceContext` `80 B`, `GridLockCommandSpec` `56 B`, `GridLockThemeInfo` `212 B`, `GridLockTypeInfo` `288 B`, `GridLockContiguousRange` `424 B`), status/UI enums, all 28 `GridLockHostApi` callbacks, and `plugin_cpp_helpers.hpp` wrappers.
-* [Plugin Authoring, UI Surfaces & Build Recipes](Plugin-Authoring-and-UI-Surfaces.md): [`scripts/init_plugin.lua`](../scripts/init_plugin.lua) scaffolding generator, zero-call `queryTypeInfo` / `resolveContiguousRange` usage, 5 context-menu surfaces, `PluginReportDockWidget` formats (`MARKDOWN`, `KEY_VALUE_TABLE`, `JSON_TREE`), `plugin.map` version scripts, `domain_mesh_probe` walkthrough, and `--verify-plugin` CI gating.
+GridLock exposes a frozen C99 binary interface (`GRIDLOCK_PLUGIN_ABI_MAJOR = 1`, `GRIDLOCK_PLUGIN_ABI_MINOR = 0`) paired with an optional header-only C++23 wrapper ([`include/gridlock/plugin_cpp_helpers.hpp`](https://github.com/bnorthern42/GridLock/blob/master/include/gridlock/plugin_cpp_helpers.hpp)) so external domain extensions inspect stopped MPI ranks and extend workstation UI surfaces without linking Qt6 or internal debugger libraries. Documentation is organized into four guides plus the scaffolding generator:
+* [Plugins (User Guide)](Plugins): Multi-forge installation (GitHub, GitLab subgroups, Codeberg, Gitea, custom Git URLs), `plugins.toml` + `plugins-lock.toml` sync, `Version (<commit_short>)` provenance, `Update` / `Update All`, live **Hot-Reload Now**, workspace `SHA-256` trust approval, and `gridlock --verify-plugin <path>`.
+* [Plugin Architecture, Lifecycle, Security & Build Pipeline](Plugin-Architecture-and-Lifecycle): Architecture diagrams, pre-`dlopen` trust gating, `PluginVerifier`, `hotReloadPlugins` (`STB_GNU_UNIQUE` symbol check + session replay), silent MI channels (`m_pendingPluginEvals` / `m_pendingPluginMemReads`), enforced resource quotas, and `PluginInstaller` internals.
+* [C99 Plugin ABI & C++23 Wrapper Specification](Plugin-C99-ABI-Reference): Exact 64-bit struct byte offsets for all 9 ABI structs (`GridLockHostApi` `312 B`, `GridLockPluginDescriptor` `160 B`, `GridLockStopInfo` `64 B`, `GridLockVariableContext` `80 B`, `GridLockSurfaceContext` `80 B`, `GridLockCommandSpec` `56 B`, `GridLockThemeInfo` `212 B`, `GridLockTypeInfo` `288 B`, `GridLockContiguousRange` `424 B`), status/UI enums, all 28 `GridLockHostApi` callbacks, and `plugin_cpp_helpers.hpp` wrappers.
+* [Plugin Authoring, UI Surfaces & Build Recipes](Plugin-Authoring-and-UI-Surfaces): [`scripts/init_plugin.lua`](https://github.com/bnorthern42/GridLock/blob/master/scripts/init_plugin.lua) scaffolding generator, zero-call `queryTypeInfo` / `resolveContiguousRange` usage, 5 context-menu surfaces, `PluginReportDockWidget` formats (`MARKDOWN`, `KEY_VALUE_TABLE`, `JSON_TREE`), `plugin.map` version scripts, `domain_mesh_probe` walkthrough, and `--verify-plugin` CI gating.
 
 * **Scaffolding, Compiling & Verifying Out-of-Tree Plugins**:
-  Generate a complete C++23 or C99 plugin project (with `plugin.map` symbol hiding for live hot-reload) via [`scripts/init_plugin.lua`](../scripts/init_plugin.lua), compile, and run the sandboxed verifier:
+  Generate a complete C++23 or C99 plugin project (with `plugin.map` symbol hiding for live hot-reload) via [`scripts/init_plugin.lua`](https://github.com/bnorthern42/GridLock/blob/master/scripts/init_plugin.lua), compile, and run the sandboxed verifier:
   ```bash
   lua scripts/init_plugin.lua --yes --name "My Mesh Probe" --lang c++23 --build meson --dir /tmp/my_mesh_probe
   meson setup /tmp/my_mesh_probe/build /tmp/my_mesh_probe -Dgridlock_include_dir="$PWD/include"
@@ -159,7 +159,7 @@ Every test target in `meson.build` runs with `QT_QPA_PLATFORM=offscreen`:
 
 ### Developer Scripts (`scripts/README.md`), GPU Opt-In Suites, Coverage & Wiki Sync
 
-For complete usage of every script under `scripts/` (including `init_plugin.lua`, `build_appimage.sh`, `capture_ui.sh`, `run_coverage.sh`, `sync_wiki.sh`, and `e2e_cli_suite.mjs`), see [`scripts/README.md`](../scripts/README.md):
+For complete usage of every script under `scripts/` (including `init_plugin.lua`, `build_appimage.sh`, `capture_ui.sh`, `run_coverage.sh`, `sync_wiki.sh`, and `e2e_cli_suite.mjs`), see [`scripts/README.md`](https://github.com/bnorthern42/GridLock/blob/master/scripts/README.md):
 
 * **Run a Single `QtTest` Slot in `gridlock_ui_tests`**:
   ```bash

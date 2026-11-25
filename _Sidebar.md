@@ -14,6 +14,12 @@
 - [Memory, RE & Profiling](Memory-Reverse-Engineering-and-Profiling)
 - [Configuration & Themes](Configuration-and-Customization)
 
+**Plugins & C99 ABI**
+- [Using Plugins](Plugins)
+- [Vol. 1: Architecture & Security](Plugin-Architecture-and-Lifecycle)
+- [Vol. 2: C99 ABI Specification](Plugin-C99-ABI-Reference)
+- [Vol. 3: Authoring & UI Surfaces](Plugin-Authoring-and-UI-Surfaces)
+
 **Internals & Plan**
 - [Developer Architecture](Developer-Architecture-and-Testing)
 - [Engineering Roadmap](Roadmap)
