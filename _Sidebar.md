@@ -13,6 +13,7 @@
 - [GDB Reference & Cheat Sheet](GDB-Reference)
 - [UI & Debugging Manual](User-Manual-UI-and-Debugging)
 - [MPI Diagnostics & HPC](MPI-Diagnostics-and-HPC-Analysis)
+- [Reference Manual & Packages](Reference-Manual-and-Package-Search)
 - [Memory, RE & Profiling](Memory-Reverse-Engineering-and-Profiling)
 - [Configuration & Themes](Configuration-and-Customization)
 
