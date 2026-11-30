@@ -15,8 +15,10 @@ Welcome to the **GridLock** documentation wiki, organized by reader goal and syn
 
 - [User Manual: UI and Debugging](User-Manual-UI-and-Debugging): Perspectives (`Alt+1..4`), Search Everywhere, execution controls, breakpoints, signals/catchpoints (`Ctrl+Alt+S`), checkpoints (`Ctrl+Alt+K`), and GDB console ergonomics.
 - [Server Rack View](Server-Rack-View): Triaging stalled multi-rank runs, filtering large rank counts, navigating active rank cards, and per-rank context actions.
-- [MPI Diagnostics and HPC Analysis](MPI-Diagnostics-and-HPC-Analysis): Diagnosing MPI deadlocks and collective mismatches, comparing divergent values across ranks, and managing OpenMP threads.
+- [MPI Diagnostics and HPC Analysis](MPI-Diagnostics-and-HPC-Analysis): Diagnosing MPI deadlocks and collective mismatches, isolating stragglers with the STAT-style Merged Parallel Stack Tree, comparing divergent values across ranks, and managing OpenMP threads.
+- [OpenMP Logical Region, Task & Barrier Inspector (OMPD)](OpenMP-OMPD-Inspector): Inspecting logical `Parallel Region -> Team -> OMP Thread` hierarchies via `libompd.so` (or GDB/LLDB fallback), tracing `omp task` creation backtraces, and collapsing runtime frames (`Hide OMP`).
 - [Memory, Reverse Engineering, and Profiling](Memory-Reverse-Engineering-and-Profiling): Memory diffing and export, heap/smaps profiling, Programmer's Calculator (`Ctrl+Alt+C`), Array & Field Plotter (`Ctrl+Alt+G`), Pointer Graph, 2D CFG + Decompiler, and Registers.
+- [Struct Layout, Cache-Line Inspector & Typed Memory Overlays](Struct-Layout-and-Cache-Line-Inspector): Inspecting DWARF byte offsets, padding holes, 64-byte cache-line straddles, greedy struct packing, and `(StructType*)0x...` overlays in Memory View.
 - [Reference Manual and Package Manager Search](Reference-Manual-and-Package-Search): Offline Zeal/Dash `.docset` lookup, built-in MPI/x86-64/GDB cards, live `man` pages, and multi-backend HPC package search (`spack`, `dnf`, `pacman`, `apt`, `zypper`, `eb`).
 
 ## Customization & Reference

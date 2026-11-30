@@ -12,7 +12,9 @@
 - [UI & Debugging Manual](User-Manual-UI-and-Debugging)
 - [Server Rack View](Server-Rack-View)
 - [MPI Diagnostics & HPC](MPI-Diagnostics-and-HPC-Analysis)
+- [OpenMP OMPD Inspector](OpenMP-OMPD-Inspector)
 - [Memory, RE & Profiling](Memory-Reverse-Engineering-and-Profiling)
+- [Struct Layout & Cache Lines](Struct-Layout-and-Cache-Line-Inspector)
 - [Reference Manual & Packages](Reference-Manual-and-Package-Search)
 
 **Customization & Reference**
