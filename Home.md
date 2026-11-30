@@ -30,4 +30,4 @@ Welcome to the **GridLock** documentation wiki, synchronized automatically from 
 ## Architecture, Testing & Roadmap
 
 - [Developer Architecture and Testing](Developer-Architecture-and-Testing): Sub-500-line modular architecture, CLI flag reference, per-directory `README.md` guides, Graphify AST graph, all 24 Meson test suites, coverage, screenshot generation, and Wiki sync.
-- [Engineering Roadmap](Roadmap): Completed `v0.9.0` deliverables and planned pre-`v1.0.0` target milestones (`v0.10.0`, `v0.11.0`).
+- [Engineering Roadmap](Roadmap): Completed `v0.10.0` deliverables and planned pre-`v1.0.0` target milestones (`v0.11.0`).
