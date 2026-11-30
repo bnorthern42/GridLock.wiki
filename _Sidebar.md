@@ -7,6 +7,7 @@
 - [Quickstart & Workflows](Quickstart-and-Workflows)
 - [Tutorials Walkthrough](Tutorials-Walkthrough)
 - [Fortran + OpenMP Tutorial](Tutorial-Fortran-OpenMP)
+- [Screenshot Gallery](Gallery)
 
 **User Reference**
 - [Keyboard Shortcuts](Keyboard-Shortcuts-and-Reference)
