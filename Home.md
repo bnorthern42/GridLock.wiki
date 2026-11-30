@@ -1,4 +1,4 @@
-# GridLock Documentation Wiki (`v0.9.0`)
+# GridLock Documentation Wiki (`v0.10.0`)
 
 Welcome to the **GridLock** documentation wiki, synchronized automatically from `docs/` on `master`.
 
@@ -9,10 +9,12 @@ Welcome to the **GridLock** documentation wiki, synchronized automatically from 
 - [Installation and Building](Installation-and-Building): Linux dependencies (Arch, Ubuntu/Debian, Fedora), AppImage usage on Wayland and X11, Meson/Ninja build, tutorial compilation, and CLI options (`--verify-plugin`, `--snapshot`, `--headless`).
 - [Quickstart and Workflows](Quickstart-and-Workflows): Launching local MPI jobs, attaching to live `/proc` OpenMPI/MPICH/SLURM jobs (`Ctrl+Alt+P`), debugging `qemu-user -g` and `gdbserver` targets (`target remote`), and importing `#SBATCH` scripts.
 - [Tutorials Walkthrough](Tutorials-Walkthrough): Step-by-step exercises for all 8 primary C++ MPI showcase programs (including `catchpoint_exceptions.cpp`) and 5 auxiliary demos in `tutorial/`.
+- [Hybrid MPI + OpenMP Fortran Tutorial](Tutorial-Fortran-OpenMP): Compiling Fortran 90/2008 + OpenMP + MPI with DWARF symbols, navigating ranks and OpenMP threads, `scheduler-locking`, 1-based column-major slices and Z-slices in `ArrayPlotDialog`, and diagnosing OpenMP/MPI barrier stalls.
 
 ## User Reference
 
 - [Keyboard Shortcuts and Quick Reference](Keyboard-Shortcuts-and-Reference): Scannable lookup tables for execution controls (`nexti`, `Ctrl+F10`, PC jump, early return), Search Everywhere (`Double Shift`, `Ctrl+P`, `Ctrl+Shift+P`), floating tools (`Ctrl+Alt+C/G/S/K/P`), breakpoint lifecycle, GDB readline bindings, and CFG shortcuts.
+- [GDB Reference & Cheat Sheet](GDB-Reference): Concise GDB command reference mapped to GridLock's UI and console workflows alongside official GNU GDB documentation links.
 - [User Manual: UI and Debugging](User-Manual-UI-and-Debugging): Perspectives (`Alt+1..4`), Search Everywhere, non-linear execution, non-destructive/temporary/regex breakpoints, `SignalCatchpointDialog` (`Ctrl+Alt+S`), `CheckpointDialog` (`Ctrl+Alt+K`), and `GdbConsoleWidget` readline ergonomics.
 - [MPI Diagnostics and HPC Analysis](MPI-Diagnostics-and-HPC-Analysis): MPMD FIFO coordinator mechanics, `ServerRackView`, `DeadlockAnalyzer`, `MpiNetworkLogWidget`, `DifferentialGrid` outlier highlighting, and `Package Manager` (`spack`, `dnf`, `pacman`, `apt`).
 - [Memory, Reverse Engineering, and Profiling](Memory-Reverse-Engineering-and-Profiling): `MemView` (`process_vm_readv`, `Diff Ranks`, `Export`), `MemoryProfilerWidget` (`smaps` + `LD_PRELOAD` heap callers), `ProgrammerCalculatorDialog` (`Ctrl+Alt+C`), `ArrayPlotDialog` (`Ctrl+Alt+G`), persistent `PointerGraphDialog`, `DisassemblyView` (2D CFG + Decompiler + Xrefs + `Alt+P` patching), and `RegisterView`.

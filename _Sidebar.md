@@ -6,9 +6,11 @@
 - [Installation & Building](Installation-and-Building)
 - [Quickstart & Workflows](Quickstart-and-Workflows)
 - [Tutorials Walkthrough](Tutorials-Walkthrough)
+- [Fortran + OpenMP Tutorial](Tutorial-Fortran-OpenMP)
 
 **User Reference**
 - [Keyboard Shortcuts](Keyboard-Shortcuts-and-Reference)
+- [GDB Reference & Cheat Sheet](GDB-Reference)
 - [UI & Debugging Manual](User-Manual-UI-and-Debugging)
 - [MPI Diagnostics & HPC](MPI-Diagnostics-and-HPC-Analysis)
 - [Memory, RE & Profiling](Memory-Reverse-Engineering-and-Profiling)
