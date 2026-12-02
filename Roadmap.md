@@ -1,15 +1,15 @@
 # GridLock Engineering Roadmap
 
-GridLock is currently at **`v0.10.0`**. For the complete history of shipped releases and capabilities, see [CHANGELOG.md](https://github.com/bnorthern42/GridLock/blob/master/CHANGELOG.md) and the user guides in `docs/`. For active quality-gate tracking, see [docs/Stability-Audit.md](https://github.com/bnorthern42/GridLock/blob/master/docs/Stability-Audit.md).
+GridLock is currently at **`v0.11.0`**. For the complete history of shipped releases and capabilities, see [CHANGELOG.md](https://github.com/bnorthern42/GridLock/blob/master/CHANGELOG.md) and the user guides in `docs/`. For active quality-gate tracking, see [docs/Stability-Audit.md](https://github.com/bnorthern42/GridLock/blob/master/docs/Stability-Audit.md).
 
 > [!IMPORTANT]
 > **Scope Boundary:** GridLock focuses on local workstation MPI debugging, remote `gdbserver` / `qemu-user` target attachment (`remote.toml`), and opt-in Slurm batch submission (`sbatch` / `squeue` / `scontrol` with per-rank `gdbserver --multi` auto-attach, experimental on production clusters).
 
 ---
 
-## Current Focus (`v0.11.0` Cycle)
+## Current Focus (Post-`v0.11.0` Cycle)
 
-Following the `v0.10.0` stability, architecture, and Fortran/OpenMP release, near-term development prioritizes reliability and polish over broad feature expansion:
+Following the `v0.11.0` workstation polish, editor ergonomics, and diagnostics release, near-term development prioritizes reliability and polish over broad feature expansion:
 
 * **Continued Stability & Reliability:** Deepening multi-rank concurrency hardening, extended ASan/UBSan and TSan stress-soak verification, and debugger protocol resilience across GDB/MI3, LLDB-DAP, OpenMPI, MPICH, and Slurm environments.
 * **UI/UX & Accessibility Polish:** Resolving visual contrast, layout responsiveness, keyboard focus traversal, and workstation ergonomics across all 19 dark and light themes.
@@ -38,3 +38,14 @@ Following the `v0.10.0` stability, architecture, and Fortran/OpenMP release, nea
 
 * **Task-Focused Workspace Presets & Cross-View Cohesion:** Curated layout presets verified across 1080p, 1440p, 4K, and tiling Wayland compositors, plus unified keyboard focus traversal and synchronized selection across docked and floating windows.
 * **Odin, Zig, & Rust Container Support (Experimental / Community-Driven):** Breakpoints, stepping, stack unwinding, and scalar inspection work today via standard DWARF output (`odin build . -debug`, `zig build -Doptimize=Debug -fllvm`, `cargo build` / `rsmpi`). Richer fat-pointer/container unpacking (`[]T`, `[dynamic]T`, `std.ArrayList`, `Vec<T>`, slices) and language-specific pretty-printers remain community-driven candidates (and can also be built as native C ABI plugins).
+
+---
+
+## Exploratory & Optional Candidates (Under Evaluation)
+
+> [!NOTE]
+> **May or May Not Be Implemented:** Items in this section are exploratory possibilities, not scheduled commitments. Each candidate is evaluated strictly against cluster portability (zero mandatory external dependencies, graceful degradation when host CLI tools are absent), ongoing maintenance cost, and GridLock's core focus as a lightweight C/C++/Fortran HPC debugger rather than a full-featured IDE.
+
+* **Workspace Git Status & Gutter Hunk Actions (Optional):** Lightweight async `git status --porcelain=v2` branch indicator, explorer status badges, and gutter hunk diff preview/revert popover when `git` and a `.git` repository are present (gracefully disabled on minimal cluster environments without `git`).
+* **Workspace Test Explorer (`CTest` / `Meson Test`) (Optional):** Passive discovery via `ctest --show-only=json-v1` and `meson introspect --tests` with pass/fail/duration output and 1-click handoff of a failing test target into the debugger (gracefully omitted when `ctest` or `meson` is unavailable).
+* **Optional Linux `perf` CPU Hotspot Sampling Tab (Build- & Runtime-Optional):** Opt-in `-Dperf_profiler` sampling tab (`perf record` / `perf report --stdio` parsing with source-line jump) that self-gates cleanly when `perf` is absent or `kernel.perf_event_paranoid` restricts user sampling on shared HPC nodes.
