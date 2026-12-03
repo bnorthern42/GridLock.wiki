@@ -1,4 +1,4 @@
-### GridLock Wiki (`v0.11.0`)
+### GridLock Wiki (`v0.12.0`)
 
 - [Home](Home)
 
