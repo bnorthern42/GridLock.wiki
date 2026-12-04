@@ -26,7 +26,9 @@
 
 **Extending & Architecture**
 - [Using Plugins](Plugins)
+- [Plugin API v2.0 Hub](Plugin-API-Hub)
+- [C99 ABI v2.0 Reference](Plugin-C99-ABI)
+- [C++23 Plugin Guide](Plugin-CPP23-API)
+- [Lua / LuaJIT gl.* API](Plugin-Lua-API)
+- [Plugin Architecture & Lifecycle](Plugin-Architecture-and-Lifecycle)
 - [Developer Architecture](Developer-Architecture-and-Testing)
-- [Vol. 1: Plugin Lifecycle](Plugin-Architecture-and-Lifecycle)
-- [Vol. 2: C99 ABI Spec](Plugin-C99-ABI-Reference)
-- [Vol. 3: Authoring Plugins](Plugin-Authoring-and-UI-Surfaces)

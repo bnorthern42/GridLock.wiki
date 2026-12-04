@@ -31,8 +31,10 @@ Welcome to the **GridLock** documentation wiki, organized by reader goal and syn
 
 ## Extending & Contributing (Architecture & Plugins)
 
-- [Using Plugins in GridLock](Plugins): Discovering, installing, updating, verifying (`--verify-plugin`), and hot-reloading native plugins from GitHub, GitLab, Codeberg, Gitea, or custom Git URLs.
-- [Developer Architecture and Testing](Developer-Architecture-and-Testing): System architecture diagrams, modular C++23 layout, CLI reference, Graphify AST graph, and all 24 Meson test suites.
-- [Plugin Architecture, Lifecycle & Security (Vol. 1)](Plugin-Architecture-and-Lifecycle): Host ownership, pre-`dlopen` `SHA-256` verification, live `hotReloadPlugins`, silent MI channels, and resource quotas.
-- [C99 Plugin ABI & C++23 Wrapper Specification (Vol. 2)](Plugin-C99-ABI-Reference): Frozen 64-bit struct layouts, status/UI enums, all 28 `GridLockHostApi` callbacks, and `include/gridlock/plugin_cpp_helpers.hpp`.
-- [Plugin Authoring, UI Surfaces & Build Recipes (Vol. 3)](Plugin-Authoring-and-UI-Surfaces): Scaffolding with `scripts/init_plugin.lua`, zero-call DWARF container reads, 5 context-menu surfaces, and CI verification.
+- [Using Plugins in GridLock](Plugins): Installing `.so` plugins and `init.lua` scripts, `--config-dir` sandboxing, `plugins.toml` sync, and workspace `SHA-256` trust.
+- [Plugin API v2.0 Hub](Plugin-API-Hub): Quick-decision matrix (Lua/LuaJIT vs. C99 vs. C++23), lifecycle diagram, `--verify-plugin` CI gate, and live Plugin Playground.
+- [C99 ABI v2.0 Reference](Plugin-C99-ABI): Zero-core-linkage C99 vtable (`0x00020000u`), 8 modular sub-tables, `plugin.map` symbol hiding, and thread-safety guarantees.
+- [C++23 Plugin Guide](Plugin-CPP23-API): `extern "C"` / `noexcept` exception firewalls, `std::expected` / RAII helpers, `domain_mesh_probe` walkthrough, and Meson/CMake recipes.
+- [Lua / LuaJIT `gl.*` API](Plugin-Lua-API): `init.lua` & offline LuaRocks, watchdog/sandbox model, async GDB/MI inspection, and retained-mode 2D canvases & heatmaps.
+- [Plugin Architecture & Lifecycle](Plugin-Architecture-and-Lifecycle): `PluginHostBridge` + `IPluginSubsystem` ownership, `RTLD_GLOBAL`, `PluginVerifier`, and `PluginInstaller`.
+- [Developer Architecture and Testing](Developer-Architecture-and-Testing): System architecture diagrams, modular C++23 layout, CLI reference, Graphify AST graph, and all 40 Meson test suites.
