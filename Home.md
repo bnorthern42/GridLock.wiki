@@ -1,4 +1,4 @@
-# GridLock Documentation Wiki (`v0.12.0`)
+# GridLock Documentation Wiki (`v0.13.0`)
 
 Welcome to the **GridLock** documentation wiki, organized by reader goal and synchronized automatically from `docs/` on `master`.
 
@@ -27,7 +27,7 @@ Welcome to the **GridLock** documentation wiki, organized by reader goal and syn
 - [Keyboard Shortcuts and Quick Reference](Keyboard-Shortcuts-and-Reference): Scannable lookup tables for stepping, Search Everywhere, floating tools, breakpoints, GDB console, and CFG navigation.
 - [GDB Reference & Cheat Sheet](GDB-Reference): Concise GDB command reference mapped to GridLock's UI and console workflows alongside official GNU GDB documentation.
 - [Screenshot Gallery](Gallery): Visual tour of GridLock's Debug/Binary/MPI perspectives, themes, 2D CFG + Decompiler, Array Plotter, Pointer Graph, and Memory Profiler.
-- [Engineering Roadmap](Roadmap): Completed `v0.12.0` deliverables and planned pre-`v1.0.0` target milestones (`v0.12.0`).
+- [Engineering Roadmap](Roadmap): Completed `v0.13.0` deliverables and planned pre-`v1.0.0` target milestones (`v0.13.0`).
 
 ## Extending & Contributing (Architecture & Plugins)
 
