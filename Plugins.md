@@ -1,4 +1,4 @@
-# Using Plugins in GridLock (`v0.13.0`)
+# Using Plugins in GridLock
 
 Plugins extend GridLock with custom inspection tools, 2D scientific canvases, solver-specific type visualizers, custom menus, modal/chorded keymaps, status-bar segments, inline extmarks, and diagnostics without modifying the core application. GridLock supports both **native compiled plugins** (C99 / C++23 `.so` / `.dylib` / `.dll` built against ABI v2.0) and **Lua / LuaJIT scripts** (`init.lua` via the optional `libgridlock_lua.so` host).
 

@@ -1,8 +1,8 @@
-# GridLock Stability & Modernization Audit (v0.13.0)
+# GridLock Stability & Modernization Audit (v0.14.0)
 
-**Scope:** Active architecture, C++23/Qt6 modernization, plugin v2.0 hardening, and release quality-gate checklist for GridLock **`v0.13.0`**.
+**Scope:** Active architecture, C++23/Qt6 modernization, plugin v2.0 hardening, and release quality-gate checklist for GridLock **`v0.14.0`**.
 **Archived Baseline:** All `v0.10.0` stability, security, protocol, lifecycle, and UI hardening items (`62 Completed | 1 Deferred`) are archived in [`docs/audits/Stability-Audit-v0.10.0.md`](audits/Stability-Audit-v0.10.0.md).
-**Reconciliation Status (`v0.13.0`):** **26 Completed (`[x]`) | 4 Open (`[ ]`)** actionable items across Section 1 (`1` completed, `0` open), Section 2 (`6` completed, `0` open), Section 3 (`0` completed, `3` open), Section 4 (`13` completed, `1` open), and Section 5 (`v0.12.0`–`v0.13.0` Hardening & Delivery: `6` completed, `0` open). All C/C++ source and header files under `src/`, `include/`, `plugins/`, and `tests/` remain strictly under the `800`-line `agent.md` ceiling (`0` files `>= 800` lines), with **`40/40`** headless Meson test suites and `tests/scripts/` Python tests passing.
+**Reconciliation Status (`v0.14.0`):** **26 Completed (`[x]`) | 4 Open (`[ ]`)** actionable items across Section 1 (`1` completed, `0` open), Section 2 (`6` completed, `0` open), Section 3 (`0` completed, `3` open), Section 4 (`13` completed, `1` open), and Section 5 (`v0.12.0`–`v0.14.0` Hardening & Delivery: `6` completed, `0` open). All C/C++ source and header files under `src/`, `include/`, `plugins/`, and `tests/` remain strictly under the `800`-line `agent.md` ceiling (`0` files `>= 800` lines), with **`63/63`** headless Meson test suites and `tests/scripts/` Python tests passing.
 
 ---
 
@@ -14,8 +14,8 @@
 | **2. C++23 & Qt6 Modernization** | Deferred `qt-cpp-review` type-safety, container, and API naming cleanups | 6 | 0 | Low-Medium |
 | **3. Scheduled Release Quality Gates** | Visual/DPI/contrast review, extended ASan/TSan soak, and file-size headroom | 0 | 3 | High |
 | **4. `qt-ui-design` UX & WCAG 2.2 Audit** | `4` Critical + `6` Warning + `3` Opportunity (completed), and `1` Opportunity UI/UX finding | 13 | 1 | Critical |
-| **5. `v0.12.0`–`v0.13.0` Hardening & Delivery** | `DEBUG` Source+Assembly split, floating popup chrome/geometry, async GDB/MI extraction, canvas input & `40/40` headless tests | 6 | 0 | High |
-| **Total** | **v0.13.0 Actionable Audit Plan** | **26** | **4** | |
+| **5. `v0.12.0`–`v0.14.0` Hardening & Delivery** | `DEBUG` Source+Assembly split, floating popup chrome/geometry, async GDB/MI extraction, canvas input & `63/63` headless tests | 6 | 0 | High |
+| **Total** | **v0.14.0 Actionable Audit Plan** | **26** | **4** | |
 
 ---
 
@@ -156,7 +156,7 @@
 
 ---
 
-## 5. `v0.12.0`–`v0.13.0` Hardening & Delivery Verification (`6` Completed | `0` Open)
+## 5. `v0.12.0`–`v0.14.0` Hardening & Delivery Verification (`6` Completed | `0` Open)
 
 - [x] **`DEBUG` perspective automatic Source + Assembly split & PC synchronization:**
   - **Target Paths:** `src/ui/mainwindow/MainWindowPerspectives.cpp`, `src/ui/views/disassembly/DisassemblyView.cpp`.
@@ -171,7 +171,7 @@
   - **Target Paths:** `src/core/plugins/ui_surfaces/PluginCanvasWidget.cpp`, `plugins/gridlock_lua/LuaBindingsCanvas.cpp`, `plugins/gridlock_lua/LuaBindingsCore.cpp`.
   - **Resolution:** Dispatched stationary left-clicks (`< 4 px`) as Lua `{ x, y, row, col, button, panel_id }` tables, added `Qt::StrongFocus` + `canvas_set_key_handler` / `gl.ui.canvas_on_key` with auto-focus on floating popup open, and wired `gl.api.defer_fn` / `gl.core.defer_fn` with watchdog protection and automatic owner-scoped cancellation on plugin/playground unload.
 - [x] **x86/x86-64 & ARMv8/AArch64 assembly syntax highlighting & `.deb` / MkDocs release pipelines:**
-  - **Target Paths:** `src/ui/views/editor/AsmSyntaxRules.{hpp,cpp}`, `scripts/build_deb.sh`, `scripts/prepare_mkdocs_from_wiki.py`, `tests/scripts/`.
-  - **Resolution:** Added theme-aware Intel/AT&T x86 and ARMv8/AArch64 assembly highlighting (`syntax_highlighting_tests`), Debian `.deb` packaging with `dpkg-shlibdeps` + `.sha256` verification, and zero-warning strict MkDocs Pages publishing.
-- [x] **`40/40` Headless Meson test coverage + Python `tests/scripts/` suite:**
-  - **Resolution:** Expanded the automated headless verification suite from `24` to **`40/40` Meson test suites** (`QT_QPA_PLATFORM=offscreen meson test -C builddir --print-errorlogs`) plus `python3 -m unittest discover -s tests/scripts -v` with zero compiler warnings and zero failures.
+  - **Target Paths:** `src/services/editor/TreeSitterService.{hpp,cpp}`, `scripts/build_deb.sh`, `scripts/prepare_mkdocs_from_wiki.py`, `tests/scripts/`.
+  - **Resolution:** Added theme-aware Intel/AT&T x86 and ARMv8/AArch64 assembly highlighting (`syntax_highlighting_tests` + `TreeSitterService`), Debian `.deb` packaging with `dpkg-shlibdeps` + `.sha256` verification, and zero-warning strict MkDocs Pages publishing.
+- [x] **`59/59` Headless Meson test coverage + Python `tests/scripts/` suite:**
+  - **Resolution:** Expanded the automated headless verification suite to **`59/59` Meson test suites** (`QT_QPA_PLATFORM=offscreen meson test -C builddir --print-errorlogs`) plus `python3 -m unittest discover -s tests/scripts -v` with zero compiler warnings and zero failures.

@@ -1,4 +1,4 @@
-### GridLock Wiki (`v0.13.0`)
+### GridLock Wiki (`v0.14.0`)
 
 - [Home](Home)
 
@@ -10,6 +10,8 @@
 
 **Debugging Workflows**
 - [UI & Debugging Manual](User-Manual-UI-and-Debugging)
+- [View Modes & Layout](View-Modes-and-Layout)
+- [Build & Find in Files](Build-and-Find-in-Files)
 - [Server Rack View](Server-Rack-View)
 - [MPI Diagnostics & HPC](MPI-Diagnostics-and-HPC-Analysis)
 - [OpenMP OMPD Inspector](OpenMP-OMPD-Inspector)
@@ -19,6 +21,7 @@
 
 **Customization & Reference**
 - [Configuration & Themes](Configuration-and-Customization)
+- [Vim Modal Editing](Vim-Modal-Editing)
 - [Keyboard Shortcuts](Keyboard-Shortcuts-and-Reference)
 - [GDB Reference & Cheat Sheet](GDB-Reference)
 - [Screenshot Gallery](Gallery)
@@ -29,6 +32,6 @@
 - [Plugin API v2.0 Hub](Plugin-API-Hub)
 - [C99 ABI v2.0 Reference](Plugin-C99-ABI)
 - [C++23 Plugin Guide](Plugin-CPP23-API)
-- [Lua / LuaJIT gl.* API](Plugin-Lua-API)
+- [Lua / LuaJIT gl.* API](Lua-API)
 - [Plugin Architecture & Lifecycle](Plugin-Architecture-and-Lifecycle)
 - [Developer Architecture](Developer-Architecture-and-Testing)
