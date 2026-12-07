@@ -9,9 +9,9 @@ GridLock is currently on **`v0.14.1`** (dynamic multi-architecture register & SI
 
 ## Completed in `v0.14.1`
 
-- [x] **Dynamic All-Register Discovery & SIMD Vector Lanes** ([[Registers and SIMD Inspection|Registers-and-SIMD-Inspection]]):
+- [x] **Dynamic All-Register Discovery & SIMD Vector Lanes** ([Registers and SIMD Inspection](Registers-and-SIMD-Inspection)):
   - Multi-architecture dynamic GDB/MI register discovery (`x86-64`, `AArch64`, `RISC-V`) with collapsible categories (`General Purpose`, `Pointer & Frame`, `Status & Control`, `FPU`, `SIMD / Vector`, `Mask Registers`), expandable FPU/SSE/AVX/AVX-512/NEON vector lanes (`f32`, `f64`, `i32`, `i64`, `hex`) with per-lane step diffing, interactive AVX-512 `k0`–`k7` opmask toggles, decoded `RFLAGS`/`MXCSR`/`NZCV`/`FPCR`/`fcsr` status bitfields, typed `x/FMT` memory jumps, and one-click hardware address watchpoint shortcuts.
-- [x] **MPI Message Queue & Unmatched Request Inspector (`MPIR` / `mqs_`)** ([[MPI Message Queue Inspector|MPI-Message-Queue-Inspector]]):
+- [x] **MPI Message Queue & Unmatched Request Inspector (`MPIR` / `mqs_`)** ([MPI Message Queue Inspector](MPI-Message-Queue-Inspector)):
   - Portable `mpi_interface.h` (`mqs_*`) adapter for OpenMPI (`libompi_dbg_msgq.so`) and MPICH (`libtvmpich.so`) via `dlopen` and GDB/MI `-data-read-memory-bytes` bridging, exposing **Posted Receives**, **Pending Sends**, **Unexpected Messages** (with clickable `Buffer Addr` -> Memory View), and an interactive **2D Rank-by-Rank Communication Matrix** with click-to-filter `(src, dst)` isolation.
 - [x] **Workspace Perspectives, Execution Control Center & Gutter Refinements:**
   - Shape-by-event-type and color-by-MPI-rank gutter markers, dynamic multi-point gutter width scaling with min/max preferences, cross-rank/cross-file `T0 -> T1` timepoint intervals with live timing logs and dedicated context menus, `SOURCE`-perspective hiding of `SYMBOLS`/`STRINGS` tabs, floating-popup default for the Execution Control Center, and Lua popup `Escape` focus/sizing fixes.
