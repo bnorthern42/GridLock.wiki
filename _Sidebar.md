@@ -1,4 +1,4 @@
-### GridLock Wiki (`v0.14.0`)
+### GridLock Wiki (`v0.14.1`)
 
 - [Home](Home)
 
@@ -14,7 +14,9 @@
 - [Build & Find in Files](Build-and-Find-in-Files)
 - [Server Rack View](Server-Rack-View)
 - [MPI Diagnostics & HPC](MPI-Diagnostics-and-HPC-Analysis)
+- [MPI Message Queue (MPIR)](MPI-Message-Queue-Inspector)
 - [OpenMP OMPD Inspector](OpenMP-OMPD-Inspector)
+- [Registers & SIMD Lanes](Registers-and-SIMD-Inspection)
 - [Memory, RE & Profiling](Memory-Reverse-Engineering-and-Profiling)
 - [Struct Layout & Cache Lines](Struct-Layout-and-Cache-Line-Inspector)
 - [Reference Manual & Packages](Reference-Manual-and-Package-Search)
