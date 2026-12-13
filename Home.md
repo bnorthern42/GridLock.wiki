@@ -31,18 +31,21 @@ Welcome to the **GridLock** documentation wiki, organized by reader goal and syn
 - [Vim Modal Editing](Vim-Modal-Editing): Opt-in `editor.vim_mode` (`gl.editor.vim_mode`), counted UTF-8 motions, composable operators, registers, AST-aware text objects (`if/af`, `ic/ac`, `il/al`), `.` dot-repeat, `q`/`@` macros, `Ctrl+V` Visual Block, and `:` Ex commands.
 - [Keyboard Shortcuts and Quick Reference](Keyboard-Shortcuts-and-Reference): Scannable lookup tables for stepping, Search Everywhere, floating tools, breakpoints, GDB console, and CFG navigation.
 - [Preferences Reference](Preferences): Category-by-category visual reference for every `Edit -> Preferences` (`Ctrl+,`) tab.
-- [Language, Runtime & Assembly Reference Index](Reference-Manuals-Index): Categorized hub for all nine systems language, parallel runtime, debugger, and CPU ISA manuals.
-- [C++ (C++17/20/23) Reference](CPP-Reference): Translation units, ODR, move semantics, RAII vs. `span`/`string_view`/`mdspan`, `concepts`, STL invalidation, atomics, UB/Sanitizers, and DWARF C++ debugging.
-- [C (C11/17/23) Reference](C-Reference): Integer promotions, `<stdint.h>`, pointers/arrays & `restrict`, struct alignment/`offsetof` & C99 vtables, safe allocation/string idioms, `<stdatomic.h>`, and `fenv.h`/Valgrind/Memory View debugging.
-- [Fortran (90–2018) Reference](Fortran-Reference): Free-form `module` units, `iso_fortran_env`, column-major layout & array descriptors/slicing, `intent` & `allocatable`, `do concurrent`/Coarrays/`mpi_f08`, `iso_c_binding`, and DWARF Fortran debugging.
+- [Screenshot Gallery](Gallery): Visual tour of GridLock's Debug/Binary/MPI perspectives, themes, 2D CFG + Decompiler, Array Plotter, Pointer Graph, and Memory Profiler.
+- [Engineering Roadmap](Roadmap): Completed `v0.15.1` deliverables and planned pre-`v1.0.0` target milestones (`v0.15.1`).
+
+## Runtimes, Assembly & Language References
+
+- [Reference Manuals Index](Reference-Manuals-Index): Categorized hub for all nine debugger, parallel runtime, CPU ISA, and systems/scientific language manuals.
 - [GDB Reference & Cheat Sheet](GDB-Reference): Concise GDB command reference mapped to GridLock's UI and console workflows alongside official GNU GDB documentation.
 - [MPI Reference](MPI-Reference): Distributed-memory MPI-3.1/4.0 execution model, communicators, point-to-point, collectives, RMA, and GridLock deadlock/queue diagnostics.
 - [OpenMP Reference](OpenMP-Reference): Fork-join thread teams, worksharing, loop scheduling, data-sharing, reductions, task DAGs, and GridLock OMPD inspection.
 - [POSIX Threads (Pthreads) Reference](Pthreads-Reference): Thread lifecycle, mutex hierarchy, condition variables, barriers, TLS, signal masks, and multi-threaded debugging.
 - [x86-64 Assembly Reference](x86-64-Assembly-Reference): AT&T vs. Intel syntax, GPR aliasing, System V AMD64 ABI, AVX2/AVX-512, ELF64 sections, and `[Registers & ELF Symbols]` inspection.
 - [ARMv8-A (AArch64) Assembly Reference](ARMv8-Assembly-Reference): A64 fixed-width ISA, AAPCS64 calling convention, `ldp`/`stp` & `adrp`, NEON/SVE, and native/QEMU debugging.
-- [Screenshot Gallery](Gallery): Visual tour of GridLock's Debug/Binary/MPI perspectives, themes, 2D CFG + Decompiler, Array Plotter, Pointer Graph, and Memory Profiler.
-- [Engineering Roadmap](Roadmap): Completed `v0.15.1` deliverables and planned pre-`v1.0.0` target milestones (`v0.15.1`).
+- [C++ (C++17/20/23) Reference](CPP-Reference): Translation units, ODR, move semantics, RAII vs. `span`/`string_view`/`mdspan`, `concepts`, STL invalidation, atomics, UB/Sanitizers, and DWARF C++ debugging.
+- [C (C11/17/23) Reference](C-Reference): Integer promotions, `<stdint.h>`, pointers/arrays & `restrict`, struct alignment/`offsetof` & C99 vtables, safe allocation/string idioms, `<stdatomic.h>`, and `fenv.h`/Valgrind/Memory View debugging.
+- [Fortran (90–2018) Reference](Fortran-Reference): Free-form `module` units, `iso_fortran_env`, column-major layout & array descriptors/slicing, `intent` & `allocatable`, `do concurrent`/Coarrays/`mpi_f08`, `iso_c_binding`, and DWARF Fortran debugging.
 
 ## Extending & Contributing (Architecture & Plugins)
 
