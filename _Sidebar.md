@@ -26,20 +26,18 @@
 - [Vim Modal Editing](Vim-Modal-Editing)
 - [Keyboard Shortcuts](Keyboard-Shortcuts-and-Reference)
 - [Preferences Reference](Preferences)
-- [Screenshot Gallery](Gallery)
-- [Engineering Roadmap](Roadmap)
-
-**Runtimes, Assembly & Language References**
 - [Reference Manuals Index](Reference-Manuals-Index)
+- [C++ (C++17/20/23) Reference](CPP-Reference)
+- [C (C11/17/23) Reference](C-Reference)
+- [Fortran (90–2018) Reference](Fortran-Reference)
 - [GDB Reference & Cheat Sheet](GDB-Reference)
 - [MPI Reference](MPI-Reference)
 - [OpenMP Reference](OpenMP-Reference)
 - [Pthreads Reference](Pthreads-Reference)
 - [x86-64 Assembly Reference](x86-64-Assembly-Reference)
 - [ARMv8-A Assembly Reference](ARMv8-Assembly-Reference)
-- [C++ Reference](CPP-Reference)
-- [C Reference](C-Reference)
-- [Fortran Reference](Fortran-Reference)
+- [Screenshot Gallery](Gallery)
+- [Engineering Roadmap](Roadmap)
 
 **Extending & Architecture**
 - [Using Plugins](Plugins)
@@ -49,4 +47,4 @@
 - [Lua / LuaJIT gl.* API](Lua-API)
 - [Plugin Architecture & Lifecycle](Plugin-Architecture-and-Lifecycle)
 - [Developer Architecture](Developer-Architecture-and-Testing)
-- [C++23 & Qt 6 Developer Reference](Cpp23-and-Qt6-Developer-Reference)
+- [C++23 & Qt 6 Dev Reference](Cpp23-and-Qt6-Developer-Reference)
