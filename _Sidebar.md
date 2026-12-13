@@ -25,7 +25,13 @@
 - [Configuration & Themes](Configuration-and-Customization)
 - [Vim Modal Editing](Vim-Modal-Editing)
 - [Keyboard Shortcuts](Keyboard-Shortcuts-and-Reference)
+- [Preferences Reference](Preferences)
 - [GDB Reference & Cheat Sheet](GDB-Reference)
+- [MPI Reference](MPI-Reference)
+- [OpenMP Reference](OpenMP-Reference)
+- [Pthreads Reference](Pthreads-Reference)
+- [x86-64 Assembly Reference](x86-64-Assembly-Reference)
+- [ARMv8-A Assembly Reference](ARMv8-Assembly-Reference)
 - [Screenshot Gallery](Gallery)
 - [Engineering Roadmap](Roadmap)
 

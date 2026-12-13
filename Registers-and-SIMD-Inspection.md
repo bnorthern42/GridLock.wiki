@@ -1,6 +1,6 @@
 # Registers and SIMD Vector Inspection
 
-GridLock's **Register View** (`RegisterView`) dynamically discovers the full hardware register set reported by the active debugger target across **x86 (`x86_64` / `i386`)**, **ARM (`AArch64` / `ARM`)**, and **RISC-V**, rendering collapsible architectural categories (auto-expanded to match the binary's ELF `e_machine` / register set on assembly and stripped stops), expandable SIMD vector lanes with per-lane step diffing, interactive AVX-512 opmask toggles (`k0`–`k7`), decoded status bitfields (`RFLAGS`/`EFLAGS`, `MXCSR`, `NZCV`/`CPSR`, `FPCR`, `fcsr`), typed `x/FMT` memory jumps, and one-click hardware address watchpoints.
+GridLock's **Register View** (`RegisterView`) dynamically discovers the full hardware register set reported by the active debugger target across **x86 (`x86_64` / `i386`)**, **ARM (`AArch64` / `ARM`)**, and **RISC-V**, rendering collapsible architectural categories (auto-expanded to match the binary's ELF `e_machine` / register set on assembly and stripped stops), expandable SIMD vector lanes with per-lane step diffing, interactive AVX-512 opmask toggles (`k0`–`k7`), decoded status bitfields (`RFLAGS`/`EFLAGS`, `MXCSR`, `NZCV`/`CPSR`, `FPCR`, `fcsr`), typed `x/FMT` memory jumps, and one-click hardware address watchpoints. For full calling-convention, register-aliasing, and instruction references, see the [x86-64 Assembly Reference](x86-64-Assembly-Reference) and [ARMv8-A (AArch64) Assembly Reference](ARMv8-Assembly-Reference).
 
 ---
 
