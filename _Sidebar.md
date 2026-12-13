@@ -47,3 +47,4 @@
 - [Lua / LuaJIT gl.* API](Lua-API)
 - [Plugin Architecture & Lifecycle](Plugin-Architecture-and-Lifecycle)
 - [Developer Architecture](Developer-Architecture-and-Testing)
+- [C++23 & Qt 6 Dev Reference](Cpp23-and-Qt6-Developer-Reference)
