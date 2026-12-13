@@ -8,7 +8,7 @@ A concise command reference and curated learning directory for GNU GDB (`GDB/MI3
   <img alt="Interactive multi-rank GDB/MI console tab inside GridLock" src="screenshots/gdb_mi_console-dark.png">
 </picture>
 
-> **Companion Reference Manuals:** [MPI](MPI-Reference) · [OpenMP](OpenMP-Reference) · [POSIX Threads (Pthreads)](Pthreads-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A (AArch64) Assembly](ARMv8-Assembly-Reference)
+> **Companion Reference Manuals:** [Reference Index](Reference-Manuals-Index) · [C++ (C++17/20/23)](CPP-Reference) · [C (C11/17/23)](C-Reference) · [Fortran (90–2018)](Fortran-Reference) · [MPI](MPI-Reference) · [OpenMP](OpenMP-Reference) · [POSIX Threads](Pthreads-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A Assembly](ARMv8-Assembly-Reference)
 
 ---
 

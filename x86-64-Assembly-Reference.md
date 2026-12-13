@@ -2,7 +2,7 @@
 
 Comprehensive architecture, calling-convention, instruction-set, and ELF64 debugging reference for **64-bit x86-64 (`AMD64` / `Intel 64`)** on Linux, covering AT&T vs. Intel syntax, GPR sub-register aliasing and `RFLAGS`, the **System V AMD64 ABI** (and Windows x64 / Linux `syscall` contrasts), addressing modes, ALU/control-flow/SSE/AVX/AVX-512 instructions, ELF64 sections, and instruction-level assembly debugging in GridLock.
 
-> **Companion Reference Manuals:** [GDB](GDB-Reference) · [ARMv8-A (AArch64) Assembly](ARMv8-Assembly-Reference) · [MPI](MPI-Reference) · [OpenMP](OpenMP-Reference) · [POSIX Threads (Pthreads)](Pthreads-Reference)
+> **Companion Reference Manuals:** [Reference Index](Reference-Manuals-Index) · [GDB](GDB-Reference) · [ARMv8-A Assembly](ARMv8-Assembly-Reference) · [C++ (C++17/20/23)](CPP-Reference) · [C (C11/17/23)](C-Reference) · [Fortran (90–2018)](Fortran-Reference) · [MPI](MPI-Reference) · [OpenMP](OpenMP-Reference) · [POSIX Threads](Pthreads-Reference)
 
 ---
 

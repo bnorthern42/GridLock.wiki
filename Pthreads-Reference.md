@@ -2,7 +2,7 @@
 
 Comprehensive systems reference for low-level shared-memory concurrency on Linux and POSIX systems with **`<pthread.h>`** (`IEEE Std 1003.1-2017 / POSIX.1`), covering thread lifecycle and attributes, mutex types and lock-order deadlock prevention, condition variables and bounded work queues, read-write locks, barriers, `pthread_once`, thread-local storage, cancellation cleanup handlers, multi-threaded signal masks, and live Pthreads debugging inside GridLock.
 
-> **Companion Reference Manuals:** [GDB](GDB-Reference) · [MPI](MPI-Reference) · [OpenMP](OpenMP-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A (AArch64) Assembly](ARMv8-Assembly-Reference)
+> **Companion Reference Manuals:** [Reference Index](Reference-Manuals-Index) · [GDB](GDB-Reference) · [MPI](MPI-Reference) · [OpenMP](OpenMP-Reference) · [C++ (C++17/20/23)](CPP-Reference) · [C (C11/17/23)](C-Reference) · [Fortran (90–2018)](Fortran-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A Assembly](ARMv8-Assembly-Reference)
 
 ---
 

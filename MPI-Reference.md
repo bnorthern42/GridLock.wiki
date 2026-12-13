@@ -2,7 +2,7 @@
 
 Comprehensive systems reference for distributed-memory programming with **MPI-3.1 / MPI-4.0** (`<mpi.h>` / `use mpi_f08`), covering rank lifecycle, communicators and Cartesian topologies, blocking and non-blocking point-to-point messaging, collective communication, derived datatypes, one-sided RMA windows, and multi-rank fault diagnosis inside GridLock.
 
-> **Companion Reference Manuals:** [GDB](GDB-Reference) · [OpenMP](OpenMP-Reference) · [POSIX Threads (Pthreads)](Pthreads-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A (AArch64) Assembly](ARMv8-Assembly-Reference)
+> **Companion Reference Manuals:** [Reference Index](Reference-Manuals-Index) · [GDB](GDB-Reference) · [OpenMP](OpenMP-Reference) · [POSIX Threads](Pthreads-Reference) · [C++ (C++17/20/23)](CPP-Reference) · [C (C11/17/23)](C-Reference) · [Fortran (90–2018)](Fortran-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A Assembly](ARMv8-Assembly-Reference)
 
 ---
 

@@ -2,7 +2,7 @@
 
 Comprehensive systems reference for shared-memory multi-threading and SIMD vectorization with **OpenMP 4.5 / 5.0 / 5.2** (`<omp.h>` / `use omp_lib`), covering the fork-join execution model, affinity and environment variables, parallel and worksharing directives, loop scheduling and NUMA locality, data-sharing clauses, reductions, synchronization, explicit DAG tasking, and live OMPD inspection inside GridLock.
 
-> **Companion Reference Manuals:** [GDB](GDB-Reference) · [MPI](MPI-Reference) · [POSIX Threads (Pthreads)](Pthreads-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A (AArch64) Assembly](ARMv8-Assembly-Reference)
+> **Companion Reference Manuals:** [Reference Index](Reference-Manuals-Index) · [GDB](GDB-Reference) · [MPI](MPI-Reference) · [POSIX Threads](Pthreads-Reference) · [C++ (C++17/20/23)](CPP-Reference) · [C (C11/17/23)](C-Reference) · [Fortran (90–2018)](Fortran-Reference) · [x86-64 Assembly](x86-64-Assembly-Reference) · [ARMv8-A Assembly](ARMv8-Assembly-Reference)
 
 ---
 
