@@ -3,7 +3,7 @@
 When you are paused inside an unfamiliar MPI collective, x86-64 instruction, or POSIX system call, switching to a web browser or a second terminal breaks your concentration. GridLock builds both an offline **Reference Manual** (Zeal/Dash `.docset` bundles, built-in MPI/ABI/GDB cards, and live `man` pages) and a multi-backend **Package Manager** search panel directly into the bottom tool rail.
 
 > [!TIP]
-> **Standalone Language, Runtime & Assembly Reference Manuals (`docs/reference/`):** Browse the [Reference Index](Reference-Manuals-Index) and GridLock's companion engineering manuals for [C++ (C++17/20/23)](CPP-Reference), [C (C11/17/23)](C-Reference), [Fortran (90–2018)](Fortran-Reference), [GDB](GDB-Reference), [MPI](MPI-Reference), [OpenMP](OpenMP-Reference), [POSIX Threads (Pthreads)](Pthreads-Reference), [x86-64 Assembly](x86-64-Assembly-Reference), and [ARMv8-A (AArch64) Assembly](ARMv8-Assembly-Reference)-also accessible offline inside **`Quick Topic (F1)`** via `ref:cpp`, `ref:c`, `ref:fortran`, `ref:mpi`, `ref:openmp`, `ref:pthreads`, `ref:asm-x86_64`, `ref:asm-armv8`, and `ref:gdb`.
+> **Standalone Language, Runtime & Assembly Reference Manuals (`docs/reference/`):** Browse the [Reference Index](Reference-Manuals-Index) and GridLock's companion engineering manuals for [C++ (C++17/20/23)](CPP-Reference), [C (C11/17/23)](C-Reference), [Fortran (90-2018)](Fortran-Reference), [GDB](GDB-Reference), [MPI](MPI-Reference), [OpenMP](OpenMP-Reference), [POSIX Threads (Pthreads)](Pthreads-Reference), [Slurm](reference/slurm.md), [x86-64 Assembly](x86-64-Assembly-Reference), and [ARMv8-A (AArch64) Assembly](ARMv8-Assembly-Reference) - also accessible offline inside **`Quick Topic (F1)`** via `ref:cpp`, `ref:c`, `ref:fortran`, `ref:mpi`, `ref:openmp`, `ref:pthreads`, `ref:slurm`, `ref:asm-x86_64`, `ref:asm-armv8`, and `ref:gdb`.
 
 ---
 
@@ -86,7 +86,7 @@ GridLock ships with built-in offline reference cards for MPI-3.1, x86-64 instruc
 
 ### Built-In Offline Manual Coverage
 
-* **Bundled Language, Runtime & Assembly Guides (`docs/reference/`):** Full offline Markdown manuals (`ref:cpp`, `ref:c`, `ref:fortran`, `ref:gdb`, `ref:mpi`, `ref:openmp`, `ref:pthreads`, `ref:asm-x86_64`, `ref:asm-armv8`) rendered inside the themed Docset reader.
+* **Bundled Language, Runtime & Assembly Guides (`docs/reference/`):** Full offline Markdown manuals (`ref:cpp`, `ref:c`, `ref:fortran`, `ref:gdb`, `ref:mpi`, `ref:openmp`, `ref:pthreads`, `ref:slurm`, `ref:asm-x86_64`, `ref:asm-armv8`) rendered inside the themed Docset reader.
 * **MPI-3.1 Routines:** `MPI_Init`, `MPI_Send`, `MPI_Recv`, `MPI_Isend`, `MPI_Irecv`, `MPI_Wait`, `MPI_Waitall`, `MPI_Barrier`, `MPI_Bcast`, `MPI_Reduce`, `MPI_Allreduce`, `MPI_Gather`, `MPI_Scatter`, `MPI_Comm_rank`, `MPI_Comm_size`, `MPI_Finalize`.
 * **x86-64 Instructions & ABI:** Common instructions (`mov`, `add`, `sub`, `xor`, `test`, `cmp`, `lea`, `call`, `ret`, `syscall`) and System V AMD64 calling-convention register roles (`x86_64-abi`).
 * **GDB / GDB/MI:** Core command and MI quick reference (`gdb-mi`).
