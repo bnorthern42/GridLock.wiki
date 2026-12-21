@@ -1,4 +1,4 @@
-# GridLock Documentation Wiki (`v0.17.5`)
+# GridLock Documentation Wiki (`v0.18.0`)
 
 Welcome to the **GridLock** documentation wiki, organized by reader goal and synchronized automatically from `docs/` on `master`.
 
@@ -42,7 +42,7 @@ Welcome to the **GridLock** documentation wiki, organized by reader goal and syn
 - [x86-64 Assembly Reference](x86-64-Assembly-Reference): AT&T vs. Intel syntax, GPR aliasing, System V AMD64 ABI, AVX2/AVX-512, ELF64 sections, and `[Registers & ELF Symbols]` inspection.
 - [ARMv8-A (AArch64) Assembly Reference](ARMv8-Assembly-Reference): A64 fixed-width ISA, AAPCS64 calling convention, `ldp`/`stp` & `adrp`, NEON/SVE, and native/QEMU debugging.
 - [Screenshot Gallery](Gallery): Visual tour of GridLock's Debug/Binary/MPI perspectives, themes, 2D CFG + Decompiler, Array Plotter, Pointer Graph, and Memory Profiler.
-- [Engineering Roadmap](Roadmap): Completed `v0.17.5` deliverables and planned pre-`v1.0.0` target milestones (`v0.17.5`).
+- [Engineering Roadmap](Roadmap): Completed `v0.18.0` deliverables and planned pre-`v1.0.0` target milestones (`v0.18.0`).
 
 ## Extending & Contributing (Architecture & Plugins)
 
@@ -50,7 +50,7 @@ Welcome to the **GridLock** documentation wiki, organized by reader goal and syn
 - [Plugin API v2.0 Hub](Plugin-API-Hub): Quick-decision matrix (Lua/LuaJIT vs. C99 vs. C++23), lifecycle diagram, `--verify-plugin` CI gate, and live Plugin Playground.
 - [C99 ABI v2.0 Reference](Plugin-C99-ABI): Zero-core-linkage C99 vtable (`0x00020000u`), 8 modular sub-tables, `plugin.map` symbol hiding, and thread-safety guarantees.
 - [C++23 Plugin Guide](Plugin-CPP23-API): `extern "C"` / `noexcept` exception firewalls, `std::expected` / RAII helpers, `domain_mesh_probe` walkthrough, and Meson/CMake recipes.
-- [Lua / LuaJIT `gl.*` API](Lua-API): `init.lua` & offline LuaRocks, watchdog/sandbox model, `gl.dbg.eval` & `gl.dbg.add_breakpoint` tracepoints, async GDB/MI inspection, and retained-mode 2D canvases & heatmaps.
+- [Lua / LuaJIT `gl.*` API Hub](Lua-API): Startup, sandbox/watchdog, `gl.api`/`gl.core`, plus focused guides for [Editor & Hooks](Lua-Editor-And-Hooks), [Debugger & MPI](Lua-Debugger-Api), [UI, Panels & Colors](Lua-Ui-And-Panels), [Layout](Lua-Layout-Api), and [Git & MCP](Lua-Git-And-Mcp-Api).
 - [Plugin Architecture & Lifecycle](Plugin-Architecture-and-Lifecycle): `PluginHostBridge` + `IPluginSubsystem` ownership, direct `BufferEngine` + `AnchorStore` binding, `RTLD_GLOBAL`, `PluginVerifier`, and `PluginInstaller`.
 - [Developer Architecture and Testing](Developer-Architecture-and-Testing): System architecture diagrams, native `PieceTable` + Tree-sitter editor layout, CLI reference, Graphify AST graph, and all 63 Meson test suites.
 - [C++23 Concepts & Qt 6 Developer Reference](Cpp23-and-Qt6-Developer-Reference): Required C++23 idioms (`std::span`, `std::expected`, `deducing this`, `std::as_const`, `std::jthread`), Qt 6 Widgets modules, ownership/threading invariants, and DPI-scaled layout rules.

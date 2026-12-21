@@ -1,4 +1,4 @@
-### GridLock Wiki (`v0.17.5`)
+### GridLock Wiki (`v0.18.0`)
 
 - [Home](Home)
 
@@ -44,7 +44,12 @@
 - [Plugin API v2.0 Hub](Plugin-API-Hub)
 - [C99 ABI v2.0 Reference](Plugin-C99-ABI)
 - [C++23 Plugin Guide](Plugin-CPP23-API)
-- [Lua / LuaJIT gl.* API](Lua-API)
+- [Lua / LuaJIT gl.* API Hub](Lua-API)
+- [Lua Editor & Hooks](Lua-Editor-And-Hooks)
+- [Lua Debugger & MPI](Lua-Debugger-Api)
+- [Lua UI, Panels & Colors](Lua-Ui-And-Panels)
+- [Lua Layout API](Lua-Layout-Api)
+- [Lua Git & MCP API](Lua-Git-And-Mcp-Api)
 - [Plugin Architecture & Lifecycle](Plugin-Architecture-and-Lifecycle)
 - [Developer Architecture](Developer-Architecture-and-Testing)
 - [C++23 & Qt 6 Dev Reference](Cpp23-and-Qt6-Developer-Reference)
