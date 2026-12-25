@@ -34,6 +34,7 @@
 - [MPI Reference](MPI-Reference)
 - [OpenMP Reference](OpenMP-Reference)
 - [Pthreads Reference](Pthreads-Reference)
+- [Slurm Workload Manager Reference](Slurm-Reference)
 - [x86-64 Assembly Reference](x86-64-Assembly-Reference)
 - [ARMv8-A Assembly Reference](ARMv8-Assembly-Reference)
 - [Screenshot Gallery](Gallery)
@@ -41,8 +42,8 @@
 
 **Extending & Architecture**
 - [Using Plugins](Plugins)
-- [Plugin API v2.0 Hub](Plugin-API-Hub)
-- [C99 ABI v2.0 Reference](Plugin-C99-ABI)
+- [Plugin API v2.1 Hub](Plugin-API-Hub)
+- [C99 ABI v2.1 Reference](Plugin-C99-ABI)
 - [C++23 Plugin Guide](Plugin-CPP23-API)
 - [Lua / LuaJIT gl.* API Hub](Lua-API)
 - [Lua Editor & Hooks](Lua-Editor-And-Hooks)
